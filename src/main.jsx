@@ -1,18 +1,19 @@
 
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
-import { BrowserRouter, Routes, Route } from 'react-router-dom'
+import { HashRouter, Routes, Route } from 'react-router-dom'
 
 import App from './App.jsx'
 import Auth from './Auth.jsx'
 import Dashboard from './Dashboard.jsx'
-import ProtectedRoute from './ProtectedRoute.jsx'
 import Library from './Library.jsx'
+import ProtectedRoute from './ProtectedRoute.jsx'
+
 import './index.css'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <BrowserRouter basename="/BOOK-MIND">
+    <HashRouter>
       <Routes>
         <Route path="/" element={<App />} />
 
@@ -20,14 +21,7 @@ createRoot(document.getElementById('root')).render(
           path="/login"
           element={<Auth mode="login" />}
         />
-<Route
-  path="/Library"
-  element={
-    <ProtectedRoute>
-      <Library />
-    </ProtectedRoute>
-  }
-/>
+
         <Route
           path="/signup"
           element={<Auth mode="signup" />}
@@ -41,7 +35,16 @@ createRoot(document.getElementById('root')).render(
             </ProtectedRoute>
           }
         />
+
+        <Route
+          path="/library"
+          element={
+            <ProtectedRoute>
+              <Library />
+            </ProtectedRoute>
+          }
+        />
       </Routes>
-    </BrowserRouter>
+    </HashRouter>
   </StrictMode>,
 )
