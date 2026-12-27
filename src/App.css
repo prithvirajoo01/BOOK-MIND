@@ -765,3 +765,12 @@ footer .brand {
   border-color: #b99aff;
   color: #c3a5ff;
 }
+.hero-actions .secondary-button {
+  background-color: #0b0b10 !important;
+  color: #f4f2fa !important;
+  border: 1px solid #393545;
+}
+.hero-actions .secondary-button:hover {
+  background-color: #211b30 !important;
+  border-color: #b99aff;
+}
