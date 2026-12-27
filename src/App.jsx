@@ -1,4 +1,5 @@
 
+import { Link } from 'react-router-dom'
 import './App.css'
 
 const features = [
@@ -44,8 +45,13 @@ function App() {
         </div>
 
         <div className="nav-actions">
-          <a href="/login" className="login-link">Log in</a>
-          <a href="/signup" className="signup-button">Get started <span>↗</span></a>
+          <Link to="/login" className="login-link">
+            Log in
+          </Link>
+
+          <Link to="/signup" className="signup-button">
+            Get started <span>↗</span>
+          </Link>
         </div>
       </nav>
 
@@ -74,9 +80,10 @@ function App() {
             </p>
 
             <div className="hero-actions">
-              <a href="#signup" className="primary-button">
+              <Link to="/signup" className="primary-button">
                 Start your journey <span>↗</span>
-              </a>
+              </Link>
+
               <a href="#features" className="secondary-button">
                 Explore features <span>↓</span>
               </a>
@@ -108,7 +115,9 @@ function App() {
                     <br />
                     LEARNING
                   </div>
-                  <div className="book-subtitle">READ · THINK · REMEMBER</div>
+                  <div className="book-subtitle">
+                    READ · THINK · REMEMBER
+                  </div>
                 </div>
                 <div className="book-pages" />
               </div>
@@ -152,8 +161,15 @@ function App() {
         <section className="features-section" id="features">
           <div className="section-heading">
             <div className="eyebrow">A NEW WAY TO LEARN</div>
-            <h2>Everything you need to<br /><span>make knowledge last.</span></h2>
-            <p>More than a digital bookshelf. A complete experience built around the way you learn.</p>
+            <h2>
+              Everything you need to
+              <br />
+              <span>make knowledge last.</span>
+            </h2>
+            <p>
+              More than a digital bookshelf. A complete experience
+              built around the way you learn.
+            </p>
           </div>
 
           <div className="feature-grid">
@@ -163,6 +179,7 @@ function App() {
                   <span className="feature-icon">{feature.icon}</span>
                   <span className="feature-number">0{index + 1}</span>
                 </div>
+
                 <div className="feature-tag">{feature.tag}</div>
                 <h3>{feature.title}</h3>
                 <p>{feature.description}</p>
@@ -175,15 +192,21 @@ function App() {
         <section className="experience-section" id="experience">
           <div className="experience-copy">
             <div className="eyebrow">LEARNING THAT STICKS</div>
-            <h2>Turn every reading session into <span>real progress.</span></h2>
+
+            <h2>
+              Turn every reading session into
+              <span> real progress.</span>
+            </h2>
+
             <p>
               Read a chapter. Ask the AI. Challenge yourself with questions.
               Write down your thoughts. Every session becomes another step
               towards lasting knowledge.
             </p>
-            <a href="/signup" className="primary-button">
+
+            <Link to="/signup" className="primary-button">
               Begin learning <span>↗</span>
-            </a>
+            </Link>
           </div>
 
           <div className="progress-preview">
@@ -225,12 +248,23 @@ function App() {
         </section>
 
         <section className="final-cta" id="signup">
-          <div className="eyebrow">YOUR NEXT CHAPTER STARTS HERE</div>
-          <h2>Make every page<br /> <span>count.</span></h2>
-          <p>Discover a smarter, more meaningful way to read and learn.</p>
-          <a href="/signup" className="primary-button">
+          <div className="eyebrow">
+            YOUR NEXT CHAPTER STARTS HERE
+          </div>
+
+          <h2>
+            Make every page
+            <br />
+            <span>count.</span>
+          </h2>
+
+          <p>
+            Discover a smarter, more meaningful way to read and learn.
+          </p>
+
+          <Link to="/signup" className="primary-button">
             Join BOOKMIND <span>↗</span>
-          </a>
+          </Link>
         </section>
       </main>
 
@@ -239,6 +273,7 @@ function App() {
           <span className="brand-mark">B.</span>
           BOOKMIND
         </a>
+
         <span>Read. Understand. Remember. Grow.</span>
         <span>© 2026 BOOKMIND</span>
       </footer>
