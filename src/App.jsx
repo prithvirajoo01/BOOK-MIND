@@ -30,6 +30,13 @@ const features = [
 ]
 
 function App() {
+  const scrollToFeatures = () => {
+    document.getElementById('features')?.scrollIntoView({
+      behavior: 'smooth',
+      block: 'start',
+    })
+  }
+
   return (
     <div className="app-shell">
       <nav className="navbar">
@@ -84,18 +91,13 @@ function App() {
                 Start your journey <span>↗</span>
               </Link>
 
-             <button
-  type="button"
-  className="secondary-button"
-  onClick={() => {
-    document.getElementById('features')?.scrollIntoView({
-      behavior: 'smooth',
-      block: 'start',
-    })
-  }}
->
-  Explore features <span>↓</span>
-</button>
+              <button
+                type="button"
+                className="secondary-button"
+                onClick={scrollToFeatures}
+              >
+                Explore features <span>↓</span>
+              </button>
             </div>
 
             <div className="hero-note">
@@ -116,18 +118,22 @@ function App() {
 
               <div className="main-book">
                 <div className="book-spine" />
+
                 <div className="book-cover">
                   <div className="book-symbol">B.</div>
                   <div className="book-lines" />
+
                   <div className="book-title">
                     THE ART OF
                     <br />
                     LEARNING
                   </div>
+
                   <div className="book-subtitle">
                     READ · THINK · REMEMBER
                   </div>
                 </div>
+
                 <div className="book-pages" />
               </div>
 
@@ -141,8 +147,10 @@ function App() {
             </div>
 
             <div className="visual-footer">
-              <span>READ</span><span>✦</span>
-              <span>UNDERSTAND</span><span>✦</span>
+              <span>READ</span>
+              <span>✦</span>
+              <span>UNDERSTAND</span>
+              <span>✦</span>
               <span>GROW</span>
             </div>
           </div>
@@ -153,14 +161,17 @@ function App() {
             <strong>01</strong>
             <span>READ WITH PURPOSE</span>
           </div>
+
           <div>
             <strong>02</strong>
             <span>LEARN WITH AI</span>
           </div>
+
           <div>
             <strong>03</strong>
             <span>BUILD CONSISTENCY</span>
           </div>
+
           <div>
             <strong>04</strong>
             <span>GROW EVERY DAY</span>
@@ -170,11 +181,13 @@ function App() {
         <section className="features-section" id="features">
           <div className="section-heading">
             <div className="eyebrow">A NEW WAY TO LEARN</div>
+
             <h2>
               Everything you need to
               <br />
               <span>make knowledge last.</span>
             </h2>
+
             <p>
               More than a digital bookshelf. A complete experience
               built around the way you learn.
@@ -224,11 +237,13 @@ function App() {
                 <span className="preview-label">YOUR DAILY PROGRESS</span>
                 <h3>Keep growing.</h3>
               </div>
+
               <span className="preview-flame">🔥</span>
             </div>
 
             <div className="streak-display">
               <strong>07</strong>
+
               <div>
                 <b>Day streak</b>
                 <small>Consistency creates progress.</small>
@@ -251,6 +266,7 @@ function App() {
                 <span>KNOWLEDGE POINTS</span>
                 <strong>850 XP</strong>
               </div>
+
               <span className="xp-icon">✦</span>
             </div>
           </div>
