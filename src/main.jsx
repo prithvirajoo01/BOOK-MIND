@@ -12,7 +12,7 @@ import './index.css'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <BrowserRouter>
+    <BrowserRouter basename="/BOOK-MIND">
       <Routes>
         <Route path="/" element={<App />} />
 
