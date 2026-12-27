@@ -1,0 +1,272 @@
+
+.library-page {
+  min-height: 100vh;
+  background: #0b0b10;
+  color: #f4f2fa;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.library-nav {
+  height: 75px;
+  padding: 15px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #292633;
+}
+
+.library-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: white;
+  text-decoration: none;
+  font-family: 'Manrope', sans-serif;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.library-back {
+  color: #b99aff;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.library-content {
+  max-width: 1100px;
+  margin: 65px auto;
+  padding: 0 25px;
+}
+
+.library-eyebrow {
+  color: #b99aff;
+  font-size: 11px;
+  letter-spacing: 2px;
+  font-weight: 700;
+}
+
+.library-heading h1 {
+  font-family: 'Manrope', sans-serif;
+  font-size: clamp(38px, 6vw, 55px);
+  margin: 15px 0 10px;
+}
+
+.library-heading h1 span {
+  color: #b99aff;
+}
+
+.library-heading p {
+  color: #aaa5b7;
+}
+
+.library-tabs {
+  display: flex;
+  gap: 12px;
+  margin: 45px 0;
+  flex-wrap: wrap;
+}
+
+.library-tabs button {
+  padding: 13px 20px;
+  border: 1px solid #393545;
+  border-radius: 9px;
+  background: #15141d;
+  color: #aaa5b7;
+  cursor: pointer;
+}
+
+.library-tabs button.active {
+  background: #b99aff;
+  color: #171020;
+  border-color: #b99aff;
+  font-weight: 700;
+}
+
+.library-section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 22px;
+}
+
+.library-section-heading h2 {
+  font-family: 'Manrope', sans-serif;
+  font-size: 22px;
+}
+
+.library-section-heading > span {
+  color: #aaa5b7;
+  font-size: 13px;
+}
+
+.library-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 22px;
+}
+
+.library-book {
+  overflow: hidden;
+  border: 1px solid #292633;
+  border-radius: 13px;
+  background: #15141d;
+}
+
+.library-book > img,
+.library-book-cover {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+}
+
+.library-book-cover {
+  display: grid;
+  place-items: center;
+  font-size: 55px;
+  background: #211b30;
+}
+
+.library-book-info {
+  padding: 16px;
+}
+
+.library-book-info h3 {
+  font-family: 'Manrope', sans-serif;
+  font-size: 16px;
+}
+
+.library-book-info p {
+  color: #aaa5b7;
+  font-size: 13px;
+}
+
+.library-book-info > span {
+  color: #b99aff;
+  font-size: 11px;
+}
+
+.library-empty {
+  padding: 65px 20px;
+  text-align: center;
+  background: #15141d;
+  border: 1px solid #292633;
+  border-radius: 15px;
+  color: #aaa5b7;
+}
+
+.library-empty > span {
+  font-size: 42px;
+}
+
+.library-empty h3 {
+  color: white;
+}
+
+@media (max-width: 600px) {
+  .library-content {
+    margin-top: 40px;
+  }
+}
+
+.library-actions {
+  margin-top: 25px;
+}
+
+.library-upload-button {
+  padding: 13px 22px;
+  border: none;
+  border-radius: 9px;
+  background: #b99aff;
+  color: #171020;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.library-message {
+  margin-top: 18px;
+  padding: 13px 16px;
+  border: 1px solid #393545;
+  border-radius: 9px;
+  color: #d7c5ff;
+  background: #15141d;
+}
+
+.library-upload-form {
+  margin-top: 25px;
+  padding: 25px;
+  border: 1px solid #393545;
+  border-radius: 14px;
+  background: #15141d;
+  display: grid;
+  gap: 16px;
+}
+
+.library-upload-form h2 {
+  margin: 0;
+}
+
+.library-upload-form label {
+  display: grid;
+  gap: 8px;
+  color: #ddd6ed;
+  font-size: 14px;
+}
+
+.library-upload-form input,
+.library-upload-form textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  border: 1px solid #393545;
+  border-radius: 8px;
+  background: #0b0b10;
+  color: white;
+  font: inherit;
+}
+
+.library-upload-form input[type="file"] {
+  padding: 10px;
+}
+
+.selected-file,
+.library-private-note {
+  color: #b99aff;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.library-form-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.library-form-actions button,
+.library-delete-button {
+  padding: 11px 16px;
+  border: 1px solid #514665;
+  border-radius: 8px;
+  background: #b99aff;
+  color: #171020;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.library-form-actions button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.library-form-actions button[type="button"] {
+  background: transparent;
+  color: #ddd6ed;
+}
+
+.library-delete-button {
+  display: block;
+  margin-top: 15px;
+  background: transparent;
+  color: #ff9999;
+  border-color: #704040;
+  font-size: 12px;
+}
