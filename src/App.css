@@ -734,6 +734,34 @@ footer .brand {
   }
 }
 .secondary-button {
-  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+
+  padding: 15px 22px;
+
+  background: transparent;
+  color: #f4f2fa;
+
+  border: 1px solid #393545;
+  border-radius: 9px;
+
   font-family: inherit;
+  font-size: 14px;
+  font-weight: 500;
+
+  cursor: pointer;
+  text-decoration: none;
+
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.secondary-button:hover {
+  background: #17141f;
+  border-color: #b99aff;
+  color: #c3a5ff;
 }
