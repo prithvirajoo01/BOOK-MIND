@@ -733,3 +733,7 @@ footer .brand {
     text-align: center;
   }
 }
+.secondary-button {
+  cursor: pointer;
+  font-family: inherit;
+}

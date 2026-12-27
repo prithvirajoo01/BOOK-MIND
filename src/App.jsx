@@ -84,9 +84,18 @@ function App() {
                 Start your journey <span>↗</span>
               </Link>
 
-              <a href="#features" className="secondary-button">
-                Explore features <span>↓</span>
-              </a>
+             <button
+  type="button"
+  className="secondary-button"
+  onClick={() => {
+    document.getElementById('features')?.scrollIntoView({
+      behavior: 'smooth',
+      block: 'start',
+    })
+  }}
+>
+  Explore features <span>↓</span>
+</button>
             </div>
 
             <div className="hero-note">
